@@ -118,8 +118,8 @@ PASSWORD=password_lms_anda
 Buka file [app.py](file:///d:/Projects/automate_logbook/app.py) menggunakan editor teks pilihan Anda (Notepad, VS Code, dll) dan ubah nilai variabel berikut jika diperlukan:
 
 ```python
-# ID Kuis (Bulan) yang akan dinilai
-QUIZ_ID = "3687" 
+# Daftar ID Kuis (Bulan) yang akan dinilai secara berurutan
+QUIZ_IDS = ["3684", "3685", "3686", "3687"]
 
 # Komentar default yang akan ditulis di logbook
 COMMENT_TEXT = "Sangat Baik"
@@ -134,7 +134,7 @@ Setiap kuis/bulan memiliki ID unik di LMS. Untuk mengetahuinya:
 4. Anda akan melihat tautan seperti berikut:
    `https://lms.infinitelearningstudent.id/mod/quiz/view.php?id=3686`
 5. Ambil angka di paling ujung setelah `id=` (pada contoh di atas adalah **`3686`**).
-6. Masukkan angka tersebut ke dalam variabel `QUIZ_ID` di file `app.py`.
+6. Masukkan angka tersebut ke dalam daftar `QUIZ_IDS` di file `app.py`. Skrip akan memeriksa setiap ID secara berurutan dan melewatinya secara otomatis tanpa error apabila tidak ada pekerjaan yang perlu dinilai.
 
 ---
 
