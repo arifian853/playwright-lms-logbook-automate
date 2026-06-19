@@ -1,0 +1,1525 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laporan Logbook Mentee — LMS Infinite Learning</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Inter', sans-serif; background: #f9fafb; color: #1f2937; padding: 2rem; line-height: 1.5; }
+        .container { max-width: 1100px; margin: 0 auto; }
+        h1 { font-size: 1.5rem; font-weight: 700; color: #111827; margin-bottom: 0.25rem; }
+        .subtitle { color: #6b7280; font-size: 0.9rem; }
+        .timestamp { display: inline-block; margin-top: 0.5rem; padding: 0.25rem 0.75rem; background: #eef2ff; color: #4f46e5; border-radius: 999px; font-size: 0.75rem; font-weight: 500; }
+        .header { margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid #e5e7eb; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+        th { text-align: left; padding: 0.6rem 0.75rem; font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #6b7280; background: #f3f4f6; border-bottom: 1px solid #e5e7eb; }
+        td { padding: 0.5rem 0.75rem; border-bottom: 1px solid #f3f4f6; }
+        tr:hover { background: #f9fafb; }
+        .summary { background: white; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1.25rem; margin-bottom: 2rem; }
+        .summary h2 { font-size: 1rem; font-weight: 600; color: #374151; margin-bottom: 0.75rem; }
+        .section { background: white; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1.25rem; margin-bottom: 1.5rem; }
+        .nav { display: flex; gap: 0.5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+        .nav a { padding: 0.35rem 0.9rem; border-radius: 999px; background: white; border: 1px solid #d1d5db; color: #374151; text-decoration: none; font-size: 0.8rem; font-weight: 500; }
+        .nav a:hover { background: #eef2ff; border-color: #818cf8; color: #4f46e5; }
+        .footer { text-align: center; margin-top: 2rem; padding: 1rem; color: #9ca3af; font-size: 0.75rem; }
+        @media (max-width: 900px) { .section div[style*="grid"] { grid-template-columns: 1fr !important; } }
+        @media print { body { background: white; padding: 0.5rem; } .nav { display: none; } .summary, .section { border: 1px solid #ccc; box-shadow: none; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Laporan Status Logbook Mentee</h1>
+            <p class="subtitle">LMS Infinite Learning — Otomasi Penilaian Logbook</p>
+            <span class="timestamp">Digenerate: 19 June 2026, 11:39:49</span>
+        </div>
+
+        <div class="nav">
+            <a href="#month-3684">Bulan 1</a><a href="#month-3685">Bulan 2</a><a href="#month-3686">Bulan 3</a><a href="#month-3687">Bulan 4</a>
+        </div>
+
+        <div class="summary">
+            <h2>Ringkasan</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Bulan</th>
+                        <th>Quiz ID</th>
+                        <th>Total Siswa</th>
+                        <th>Sudah Selesai</th>
+                        <th>Belum Selesai</th>
+                        <th>Dinilai Hari Ini</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+        <tr>
+            <td>Bulan 1</td>
+            <td style="color:#888;font-family:monospace">3684</td>
+            <td>65</td>
+            <td style="color:#16a34a;font-weight:600">62</td>
+            <td style="color:#dc2626;font-weight:600">3</td>
+            <td style="color:#2563eb;font-weight:600">0</td>
+        </tr>
+        <tr>
+            <td>Bulan 2</td>
+            <td style="color:#888;font-family:monospace">3685</td>
+            <td>58</td>
+            <td style="color:#16a34a;font-weight:600">54</td>
+            <td style="color:#dc2626;font-weight:600">4</td>
+            <td style="color:#2563eb;font-weight:600">0</td>
+        </tr>
+        <tr>
+            <td>Bulan 3</td>
+            <td style="color:#888;font-family:monospace">3686</td>
+            <td>53</td>
+            <td style="color:#16a34a;font-weight:600">52</td>
+            <td style="color:#dc2626;font-weight:600">1</td>
+            <td style="color:#2563eb;font-weight:600">0</td>
+        </tr>
+        <tr>
+            <td>Bulan 4</td>
+            <td style="color:#888;font-family:monospace">3687</td>
+            <td>44</td>
+            <td style="color:#16a34a;font-weight:600">43</td>
+            <td style="color:#dc2626;font-weight:600">1</td>
+            <td style="color:#2563eb;font-weight:600">0</td>
+        </tr>
+                </tbody>
+            </table>
+        </div>
+
+        
+        <div class="section" id="month-3684">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;padding-bottom:0.5rem;border-bottom:2px solid #e5e7eb">
+                <h2 style="font-size:1.25rem;font-weight:700;color:#1f2937">Bulan 1</h2>
+                <div style="display:flex;gap:0.5rem">
+                    <span style="padding:0.25rem 0.75rem;border-radius:999px;font-size:0.8rem;font-weight:600;background:#dcfce7;color:#16a34a">62 Selesai</span>
+                    <span style="padding:0.25rem 0.75rem;border-radius:999px;font-size:0.8rem;font-weight:600;background:#fef2f2;color:#dc2626">3 Belum</span>
+                </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem">
+                <div>
+                    <h3 style="font-size:0.95rem;font-weight:600;color:#dc2626;margin-bottom:0.75rem">&#10060; Belum Mengerjakan (3)</h3>
+                    <table>
+                        <thead><tr><th>No</th><th>Nama Siswa</th><th>Status</th><th>Nilai</th></tr></thead>
+                        <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>DR</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>RF</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>SK</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr></tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3 style="font-size:0.95rem;font-weight:600;color:#16a34a;margin-bottom:0.75rem">&#9989; Sudah Mengerjakan (62)</h3>
+                    <table>
+                        <thead><tr><th>No</th><th>Nama Siswa</th><th>Status</th><th>Nilai</th></tr></thead>
+                        <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>AN</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>MV</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>AN</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>JS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>RR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>ZZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>MA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>SS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>CT</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>JV</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>LP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>RF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>AF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>GT</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>CT</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>DR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>HH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>ES</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>KH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>SK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td>HP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>MO</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>23</td>
+                    <td>RF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>NK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>25</td>
+                    <td>LL</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>26</td>
+                    <td>MF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>27</td>
+                    <td>DP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>28</td>
+                    <td>FS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td>RD</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>30</td>
+                    <td>MK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>31</td>
+                    <td>JI</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>32</td>
+                    <td>EL</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>33</td>
+                    <td>MA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td>ET</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>35</td>
+                    <td>RS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>36</td>
+                    <td>MZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>37</td>
+                    <td>AG</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td>NZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>39</td>
+                    <td>Nayra Zanetti Windy Rahmantya</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>40</td>
+                    <td>JR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>41</td>
+                    <td>SI</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>42</td>
+                    <td>LB</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>43</td>
+                    <td>AD</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>44</td>
+                    <td>JJ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>45</td>
+                    <td>CA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>46</td>
+                    <td>HB</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>47</td>
+                    <td>IA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>48</td>
+                    <td>LH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>49</td>
+                    <td>RS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>50</td>
+                    <td>SS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>51</td>
+                    <td>LP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>52</td>
+                    <td>Lutfiana Putri Amalia</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>53</td>
+                    <td>AN</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>54</td>
+                    <td>FE</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>55</td>
+                    <td>DC</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>56</td>
+                    <td>KY</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>57</td>
+                    <td>MR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>58</td>
+                    <td>CC</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>59</td>
+                    <td>FF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>60</td>
+                    <td>RD</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>61</td>
+                    <td>IA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>62</td>
+                    <td>HP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="section" id="month-3685">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;padding-bottom:0.5rem;border-bottom:2px solid #e5e7eb">
+                <h2 style="font-size:1.25rem;font-weight:700;color:#1f2937">Bulan 2</h2>
+                <div style="display:flex;gap:0.5rem">
+                    <span style="padding:0.25rem 0.75rem;border-radius:999px;font-size:0.8rem;font-weight:600;background:#dcfce7;color:#16a34a">54 Selesai</span>
+                    <span style="padding:0.25rem 0.75rem;border-radius:999px;font-size:0.8rem;font-weight:600;background:#fef2f2;color:#dc2626">4 Belum</span>
+                </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem">
+                <div>
+                    <h3 style="font-size:0.95rem;font-weight:600;color:#dc2626;margin-bottom:0.75rem">&#10060; Belum Mengerjakan (4)</h3>
+                    <table>
+                        <thead><tr><th>No</th><th>Nama Siswa</th><th>Status</th><th>Nilai</th></tr></thead>
+                        <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>LH</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>SI</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>SK</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Firman Fadilah</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr></tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3 style="font-size:0.95rem;font-weight:600;color:#16a34a;margin-bottom:0.75rem">&#9989; Sudah Mengerjakan (54)</h3>
+                    <table>
+                        <thead><tr><th>No</th><th>Nama Siswa</th><th>Status</th><th>Nilai</th></tr></thead>
+                        <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>ZZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>GT</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>RF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>SK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>RS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>HH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>JR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>SI</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>MK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Muhammad Kamal Jaya</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>LL</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>KY</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>FS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>NZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>ES</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>MV</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>LP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>SS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>MA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>CT</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td>CA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>LB</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>23</td>
+                    <td>DR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>DP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>25</td>
+                    <td>Dian Purbo Wicaksono</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>26</td>
+                    <td>LH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>27</td>
+                    <td>RR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>28</td>
+                    <td>NK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td>DC</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>30</td>
+                    <td>JJ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>31</td>
+                    <td>AN</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>32</td>
+                    <td>EL</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>33</td>
+                    <td>ET</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td>KH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>35</td>
+                    <td>AD</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>36</td>
+                    <td>AG</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>37</td>
+                    <td>SS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td>HB</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>39</td>
+                    <td>AF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>40</td>
+                    <td>MZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>41</td>
+                    <td>Muhammad Zaenal Abidin Abdurrahman</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>42</td>
+                    <td>MF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>43</td>
+                    <td>JI</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>44</td>
+                    <td>MA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>45</td>
+                    <td>JS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>46</td>
+                    <td>MR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>47</td>
+                    <td>RD</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>48</td>
+                    <td>FE</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>49</td>
+                    <td>IA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>50</td>
+                    <td>IA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>51</td>
+                    <td>I Dewa Ayu Agung Rai Ratna Karang</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>52</td>
+                    <td>FF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>53</td>
+                    <td>HP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>54</td>
+                    <td>RS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="section" id="month-3686">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;padding-bottom:0.5rem;border-bottom:2px solid #e5e7eb">
+                <h2 style="font-size:1.25rem;font-weight:700;color:#1f2937">Bulan 3</h2>
+                <div style="display:flex;gap:0.5rem">
+                    <span style="padding:0.25rem 0.75rem;border-radius:999px;font-size:0.8rem;font-weight:600;background:#dcfce7;color:#16a34a">52 Selesai</span>
+                    <span style="padding:0.25rem 0.75rem;border-radius:999px;font-size:0.8rem;font-weight:600;background:#fef2f2;color:#dc2626">1 Belum</span>
+                </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem">
+                <div>
+                    <h3 style="font-size:0.95rem;font-weight:600;color:#dc2626;margin-bottom:0.75rem">&#10060; Belum Mengerjakan (1)</h3>
+                    <table>
+                        <thead><tr><th>No</th><th>Nama Siswa</th><th>Status</th><th>Nilai</th></tr></thead>
+                        <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>SK</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr></tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3 style="font-size:0.95rem;font-weight:600;color:#16a34a;margin-bottom:0.75rem">&#9989; Sudah Mengerjakan (52)</h3>
+                    <table>
+                        <thead><tr><th>No</th><th>Nama Siswa</th><th>Status</th><th>Nilai</th></tr></thead>
+                        <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>ZZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>GT</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>MK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>LP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>LL</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>JJ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>NK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>MZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>KY</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>RF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>SS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>AG</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>DC</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>SK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>JI</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>JS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>MF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>DP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>CA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>LB</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td>NZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>MR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>23</td>
+                    <td>AF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>KH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>25</td>
+                    <td>HH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>26</td>
+                    <td>HB</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>27</td>
+                    <td>RD</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>28</td>
+                    <td>JR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td>SI</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>30</td>
+                    <td>DR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>31</td>
+                    <td>SS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>32</td>
+                    <td>MA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>33</td>
+                    <td>AN</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td>FS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>35</td>
+                    <td>Febriana Dery Shinta</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>36</td>
+                    <td>Febriana Dery Shinta</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>37</td>
+                    <td>IA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td>ES</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>39</td>
+                    <td>ET</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>40</td>
+                    <td>MA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>41</td>
+                    <td>MV</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>42</td>
+                    <td>RR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>43</td>
+                    <td>IA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>44</td>
+                    <td>EL</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>45</td>
+                    <td>FF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>46</td>
+                    <td>AD</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>47</td>
+                    <td>Albertino Dee Suprana</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>48</td>
+                    <td>HP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>49</td>
+                    <td>LH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>50</td>
+                    <td>CT</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>51</td>
+                    <td>RS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>52</td>
+                    <td>FE</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="section" id="month-3687">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;padding-bottom:0.5rem;border-bottom:2px solid #e5e7eb">
+                <h2 style="font-size:1.25rem;font-weight:700;color:#1f2937">Bulan 4</h2>
+                <div style="display:flex;gap:0.5rem">
+                    <span style="padding:0.25rem 0.75rem;border-radius:999px;font-size:0.8rem;font-weight:600;background:#dcfce7;color:#16a34a">43 Selesai</span>
+                    <span style="padding:0.25rem 0.75rem;border-radius:999px;font-size:0.8rem;font-weight:600;background:#fef2f2;color:#dc2626">1 Belum</span>
+                </div>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:1.5rem">
+                <div>
+                    <h3 style="font-size:0.95rem;font-weight:600;color:#dc2626;margin-bottom:0.75rem">&#10060; Belum Mengerjakan (1)</h3>
+                    <table>
+                        <thead><tr><th>No</th><th>Nama Siswa</th><th>Status</th><th>Nilai</th></tr></thead>
+                        <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>KY</td>
+                    <td style="color:#d97706">In progress</td>
+                    <td>Review attempt</td>
+                </tr></tbody>
+                    </table>
+                </div>
+                <div>
+                    <h3 style="font-size:0.95rem;font-weight:600;color:#16a34a;margin-bottom:0.75rem">&#9989; Sudah Mengerjakan (43)</h3>
+                    <table>
+                        <thead><tr><th>No</th><th>Nama Siswa</th><th>Status</th><th>Nilai</th></tr></thead>
+                        <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>LP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>MZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>JJ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>ZZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>MF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>NZ</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>SS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>NK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>LB</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>KH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>11</td>
+                    <td>LL</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>GT</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>AG</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>DC</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>MK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>CA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>SS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>DR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>AF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>JS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>21</td>
+                    <td>MR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>HB</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>23</td>
+                    <td>RD</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>DP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>25</td>
+                    <td>JR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>26</td>
+                    <td>AN</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>27</td>
+                    <td>MA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>28</td>
+                    <td>IA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td>MV</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>30</td>
+                    <td>ET</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>31</td>
+                    <td>ES</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>32</td>
+                    <td>HH</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>33</td>
+                    <td>FS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td>MA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>35</td>
+                    <td>DR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>36</td>
+                    <td>IA</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>37</td>
+                    <td>SK</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td>EL</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>39</td>
+                    <td>RR</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>40</td>
+                    <td>RF</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>41</td>
+                    <td>HP</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>42</td>
+                    <td>JI</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr>
+                <tr>
+                    <td>43</td>
+                    <td>RS</td>
+                    <td style="color:#16a34a">Finished</td>
+                    <td>Review attempt</td>
+                </tr></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Digenerate otomatis oleh Playwright LMS Logbook Automate &mdash; 19 June 2026, 11:39:49</p>
+        </div>
+    </div>
+</body>
+</html>
